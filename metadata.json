@@ -1,0 +1,6 @@
+{
+  "name": "Dropzone: Last Survivor",
+  "description": "Fast-paced 3D browser multiplayer battle royale third-person shooter set on a stylized low-poly island.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
